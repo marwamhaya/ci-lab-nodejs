@@ -25,3 +25,5 @@ jobs:
 
       - name: Check Node.js version
         run: node --version
+      - name: Exécuter les tests
+        run: npm test
